@@ -4,7 +4,7 @@
 
 
 ![Drone Image](Drone1.jpeg)
-![Uploading WhatsApp Image 2023-11-26 at 17.52.10_1c5bebae.jpg…]()
+
 
 
 ## Overview
